@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Sharanya &amp; Nagaraju Bava — A Little Miracle Is on the Way</title>
+  <meta name="description" content="A heartfelt digital keepsake gifted by Yuvraj, Rithika, Lahari & Shubham celebrating Sharanya & Nagaraju Bava as they welcome a little miracle into the world." />
+
+  <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Clean Modern Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & LUXURY EDITORIAL PALETTE
+       ========================================================================== */
+    :root {
+      --bg-ivory: #FDFBF7;
+      --bg-cream: #F7F2EA;
+      --blush-pink: #F5E6E4;
+      --blush-mist: #FAF0EE;
+      --dusty-rose: #C98A87;
+      --dusty-rose-deep: #A96B68;
+      --champagne-gold: #C5A46D;
+      --champagne-soft: #E5D4B3;
+      --charcoal-ink: #3A302C;
+      --warm-taupe: #6E605B;
+      --card-border: rgba(197, 164, 109, 0.32);
+      --shadow-editorial: 0 24px 60px -16px rgba(58, 48, 44, 0.08);
+      --shadow-rose: 0 14px 36px -10px rgba(201, 138, 135, 0.28);
+      --shadow-gold: 0 14px 36px -8px rgba(197, 164, 109, 0.32);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE STYLES
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-ivory);
+      color: var(--charcoal-ink);
+      font-family: var(--font-sans);
+      line-height: 1.75;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background-color: var(--blush-pink);
+      color: var(--charcoal-ink);
+    }
+
+    /* Subtle Linen Paper Grain Pattern */
+    .paper-pattern {
+      background-image: radial-gradient(rgba(197, 164, 109, 0.09) 1px, transparent 0);
+      background-size: 28px 28px;
+    }
+
+    /* Container Utility */
+    .container {
+      width: 100%;
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .container-narrow {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* ==========================================================================
+       3. TYPOGRAPHY & SECTION HEADERS
+       ========================================================================== */
+    .eyebrow {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--dusty-rose-deep);
+      margin-bottom: 0.85rem;
+    }
+
+    .eyebrow-gold {
+      color: var(--champagne-gold);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4.5vw, 3.35rem);
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--charcoal-ink);
+      letter-spacing: -0.01em;
+    }
+
+    .section-title em {
+      font-style: italic;
+      color: var(--dusty-rose);
+    }
+
+    /* ==========================================================================
+       4. FLOATING PETAL CANVAS & SIDE CHAPTER NAVIGATION
+       ========================================================================== */
+    #petal-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 50;
+    }
+
+    .chapter-nav {
+      position: fixed;
+      right: 1.5rem;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 40;
+      display: none;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.9rem;
+    }
+
+    @media (min-width: 900px) {
+      .chapter-nav {
+        display: flex;
+      }
+    }
+
+    .chapter-link {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      padding: 0.2rem;
+    }
+
+    .chapter-label {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--warm-taupe);
+      background: rgba(253, 251, 247, 0.92);
+      border: 1px solid rgba(197, 164, 109, 0.25);
+      padding: 0.28rem 0.7rem;
+      border-radius: 9999px;
+      opacity: 0;
+      transform: translateX(6px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      pointer-events: none;
+      box-shadow: 0 4px 12px rgba(58, 48, 44, 0.05);
+    }
+
+    .chapter-link:hover .chapter-label,
+    .chapter-link:focus-visible .chapter-label {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .chapter-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 9999px;
+      background-color: rgba(201, 138, 135, 0.35);
+      transition: transform 0.35s ease, background-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .chapter-link.active .chapter-dot {
+      background-color: var(--champagne-gold);
+      transform: scale(1.45);
+      box-shadow: 0 0 0 4px rgba(197, 164, 109, 0.2);
+    }
+
+    /* ==========================================================================
+       5. SECTION 1 — WELCOME HERO
+       ========================================================================== */
+    .hero-section {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 5rem 1.5rem;
+      overflow: hidden;
+    }
+
+    .ambient-glow {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(75px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .glow-top-left {
+      top: -6rem;
+      left: -6rem;
+      width: 24rem;
+      height: 24rem;
+      background: rgba(245, 230, 228, 0.75);
+    }
+
+    .glow-bottom-right {
+      bottom: -7rem;
+      right: -6rem;
+      width: 26rem;
+      height: 26rem;
+      background: rgba(229, 212, 179, 0.42);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .hero-floral {
+      width: 148px;
+      height: 78px;
+      margin: 0 auto 1.6rem;
+      animation: gentleFloat 6s ease-in-out infinite;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.65rem, 6.8vw, 4.85rem);
+      font-weight: 400;
+      line-height: 1.1;
+      color: var(--charcoal-ink);
+      letter-spacing: -0.015em;
+    }
+
+    .hero-title span {
+      font-style: italic;
+      color: var(--dusty-rose);
+    }
+
+    .ornament-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+      margin: 1.6rem auto;
+    }
+
+    .ornament-line {
+      width: 3.75rem;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--champagne-gold), transparent);
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.5rem, 3.4vw, 2.35rem);
+      font-weight: 400;
+      color: var(--warm-taupe);
+      margin-bottom: 2.75rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      padding: 1.05rem 2.25rem;
+      border-radius: 9999px;
+      background-color: var(--charcoal-ink);
+      color: var(--bg-ivory);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      border: 1px solid rgba(197, 164, 109, 0.35);
+      cursor: pointer;
+      box-shadow: var(--shadow-editorial);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  background-color 0.35s ease,
+                  box-shadow 0.35s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--dusty-rose-deep);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-rose);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-primary:focus-visible {
+      outline: 2px solid var(--champagne-gold);
+      outline-offset: 4px;
+    }
+
+    .btn-primary svg {
+      transition: transform 0.35s ease;
+    }
+
+    .btn-primary:hover svg {
+      transform: translateY(3px);
+    }
+
+    /* Hero Staggered Entrance */
+    @keyframes fadeUpSlow {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-7px) rotate(1.2deg); }
+    }
+
+    .anim-1 { animation: fadeUpSlow 1s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
+    .anim-2 { animation: fadeUpSlow 1s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both; }
+    .anim-3 { animation: fadeUpSlow 1s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both; }
+    .anim-4 { animation: fadeUpSlow 1s cubic-bezier(0.22, 1, 0.36, 1) 0.8s both; }
+
+    /* ==========================================================================
+       6. SECTION 2 — THEIR NEW CHAPTER
+       ========================================================================== */
+    .chapter-section {
+      padding: 6.5rem 0;
+      background-color: var(--bg-cream);
+      border-top: 1px solid rgba(197, 164, 109, 0.18);
+    }
+
+    .section-header-center {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 4rem;
+    }
+
+    .chapter-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.75rem;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .chapter-grid {
+        grid-template-columns: 5fr 7fr;
+        gap: 3.5rem;
+      }
+    }
+
+    .crest-card {
+      background: linear-gradient(160deg, var(--bg-ivory) 0%, var(--blush-mist) 100%);
+      border: 1px solid rgba(201, 138, 135, 0.3);
+      border-radius: 1.75rem;
+      padding: 2.75rem 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-rose);
+      position: relative;
+    }
+
+    .crest-svg {
+      width: 175px;
+      height: 175px;
+      margin: 0 auto 1.25rem;
+      display: block;
+    }
+
+    .crest-names {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.45rem;
+      color: var(--charcoal-ink);
+    }
+
+    .crest-caption {
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--warm-taupe);
+      margin-top: 0.35rem;
+    }
+
+    .chapter-narrative {
+      display: flex;
+      flex-direction: column;
+      gap: 1.35rem;
+    }
+
+    .lead-paragraph {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.8vw, 1.95rem);
+      line-height: 1.38;
+      color: var(--charcoal-ink);
+    }
+
+    .body-paragraph {
+      font-size: 1.02rem;
+      font-weight: 300;
+      color: var(--warm-taupe);
+      line-height: 1.85;
+    }
+
+    .editorial-quote {
+      margin-top: 0.5rem;
+      padding-left: 1.35rem;
+      border-left: 2px solid var(--champagne-gold);
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.32rem;
+      line-height: 1.5;
+      color: var(--charcoal-ink);
+    }
+
+    /* ==========================================================================
+       7. SECTION 3 — A PERSONAL LETTER (STATIONERY CARD)
+       ========================================================================== */
+    .letter-section {
+      padding: 6.5rem 0;
+      background-color: var(--bg-ivory);
+      border-top: 1px solid rgba(197, 164, 109, 0.18);
+    }
+
+    .stationery-card {
+      background: linear-gradient(145deg, #FDFBF7 0%, #F9F4EC 100%);
+      border: 1px solid rgba(197, 164, 109, 0.38);
+      border-radius: 1.75rem;
+      padding: clamp(2rem, 5vw, 4.25rem);
+      box-shadow: var(--shadow-editorial);
+      position: relative;
+    }
+
+    .stationery-card::before {
+      content: '';
+      position: absolute;
+      inset: 10px;
+      border: 1px solid rgba(201, 138, 135, 0.26);
+      border-radius: 1.25rem;
+      pointer-events: none;
+    }
+
+    .stationery-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid rgba(197, 164, 109, 0.25);
+    }
+
+    .monogram-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .monogram-circle {
+      width: 2.85rem;
+      height: 2.85rem;
+      border-radius: 9999px;
+      background-color: var(--blush-pink);
+      border: 1px solid rgba(197, 164, 109, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--charcoal-ink);
+    }
+
+    .stationery-meta-label {
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--warm-taupe);
+    }
+
+    .stationery-meta-title {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.1rem;
+      color: var(--charcoal-ink);
+    }
+
+    .salutation {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.65rem, 3vw, 2.15rem);
+      color: var(--charcoal-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    .letter-body {
+      display: flex;
+      flex-direction: column;
+      gap: 1.35rem;
+      font-size: 1.04rem;
+      font-weight: 300;
+      line-height: 1.9;
+      color: rgba(58, 48, 44, 0.92);
+    }
+
+    .letter-highlight {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.3rem, 2.4vw, 1.55rem);
+      line-height: 1.6;
+      color: var(--charcoal-ink);
+      padding-top: 0.25rem;
+    }
+
+    .signature-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid rgba(197, 164, 109, 0.22);
+    }
+
+    .sign-off-label {
+      font-size: 0.92rem;
+      font-weight: 300;
+      color: var(--warm-taupe);
+      margin-bottom: 0.35rem;
+    }
+
+    .signature-names {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.7rem, 3.2vw, 2.25rem);
+      color: var(--dusty-rose-deep);
+      line-height: 1.3;
+    }
+
+    /* ==========================================================================
+       8. SECTION 4 — A LITTLE ONE IS ON THE WAY
+       ========================================================================== */
+    .little-one-section {
+      position: relative;
+      padding: 6.5rem 0;
+      background-color: var(--bg-cream);
+      border-top: 1px solid rgba(197, 164, 109, 0.18);
+      overflow: hidden;
+    }
+
+    .baby-medallion {
+      max-width: 440px;
+      margin: 0 auto 4rem;
+      background-color: var(--bg-ivory);
+      border: 1px solid rgba(197, 164, 109, 0.35);
+      border-radius: 9999px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      box-shadow: var(--shadow-editorial);
+    }
+
+    .baby-shoes-svg {
+      width: 230px;
+      height: 162px;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .medallion-caption {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.2rem;
+      color: var(--warm-taupe);
+      margin-top: 0.5rem;
+    }
+
+    .wishes-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .wishes-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.75rem;
+      }
+    }
+
+    .wish-card {
+      background-color: var(--bg-ivory);
+      border: 1px solid rgba(197, 164, 109, 0.25);
+      border-radius: 1.25rem;
+      padding: 2rem 1.75rem;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+    }
+
+    .wish-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-editorial);
+    }
+
+    .wish-icon {
+      width: 2.85rem;
+      height: 2.85rem;
+      border-radius: 9999px;
+      background-color: var(--blush-pink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--dusty-rose-deep);
+      margin-bottom: 1.25rem;
+    }
+
+    .wish-card-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      color: var(--charcoal-ink);
+      margin-bottom: 0.6rem;
+    }
+
+    .wish-card-text {
+      font-size: 0.95rem;
+      font-weight: 300;
+      color: var(--warm-taupe);
+      line-height: 1.75;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.35; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.1); }
+    }
+
+    .deco-star {
+      position: absolute;
+      pointer-events: none;
+      animation: twinkle 4s ease-in-out infinite;
+    }
+
+    /* ==========================================================================
+       9. SECTION 5 — INTERACTIVE SURPRISE REVEAL
+       ========================================================================== */
+    .surprise-section {
+      padding: 6.5rem 0;
+      background-color: var(--blush-mist);
+      border-top: 1px solid rgba(197, 164, 109, 0.18);
+      text-align: center;
+    }
+
+    .envelope-box {
+      background-color: var(--bg-ivory);
+      border: 1px solid rgba(197, 164, 109, 0.42);
+      border-radius: 1.75rem;
+      padding: clamp(2.25rem, 5vw, 3.75rem);
+      box-shadow: var(--shadow-editorial);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .corner-flourish {
+      position: absolute;
+      width: 1.75rem;
+      height: 1.75rem;
+      border-color: rgba(197, 164, 109, 0.45);
+      border-style: solid;
+      pointer-events: none;
+    }
+
+    .corner-tl { top: 0.85rem; left: 0.85rem; border-width: 1px 0 0 1px; border-top-left-radius: 0.65rem; }
+    .corner-tr { top: 0.85rem; right: 0.85rem; border-width: 1px 1px 0 0; border-top-right-radius: 0.65rem; }
+    .corner-bl { bottom: 0.85rem; left: 0.85rem; border-width: 0 0 1px 1px; border-bottom-left-radius: 0.65rem; }
+    .corner-br { bottom: 0.85rem; right: 0.85rem; border-width: 0 1px 1px 0; border-bottom-right-radius: 0.65rem; }
+
+    .wax-seal {
+      width: 5rem;
+      height: 5rem;
+      margin: 0 auto 1.65rem;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, var(--champagne-gold), var(--dusty-rose-deep));
+      color: var(--bg-ivory);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-gold);
+      position: relative;
+      transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.4s ease;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.96); opacity: 0.65; }
+      75% { transform: scale(1.24); opacity: 0; }
+      100% { transform: scale(1.24); opacity: 0; }
+    }
+
+    .wax-seal::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      border: 1px solid var(--champagne-gold);
+      animation: pulseRing 2.6s ease-out infinite;
+    }
+
+    .btn-reveal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      padding: 0.95rem 2rem;
+      border-radius: 9999px;
+      background-color: var(--dusty-rose-deep);
+      color: var(--bg-ivory);
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      box-shadow: var(--shadow-rose);
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .btn-reveal:hover {
+      background-color: var(--charcoal-ink);
+      transform: translateY(-2px);
+    }
+
+    .btn-reveal:focus-visible {
+      outline: 2px solid var(--champagne-gold);
+      outline-offset: 4px;
+    }
+
+    .hidden-surprise {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translateY(18px);
+      transition: max-height 1s cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 0.85s ease 0.2s,
+                  transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
+    }
+
+    .envelope-box.is-open .hidden-surprise {
+      max-height: 850px;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .surprise-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--champagne-gold);
+      max-width: 520px;
+      margin: 0 auto 1rem;
+      line-height: 1.65;
+    }
+
+    .surprise-heading {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.85rem, 3.8vw, 2.65rem);
+      font-weight: 400;
+      color: var(--charcoal-ink);
+      line-height: 1.25;
+      margin-bottom: 1.25rem;
+    }
+
+    .surprise-text {
+      font-size: 1.02rem;
+      font-weight: 300;
+      color: var(--warm-taupe);
+      line-height: 1.85;
+      max-width: 560px;
+      margin: 0 auto 2rem;
+    }
+
+    .btn-petals {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.78rem 1.6rem;
+      border-radius: 9999px;
+      background-color: var(--blush-pink);
+      color: var(--charcoal-ink);
+      border: 1px solid rgba(201, 138, 135, 0.45);
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .btn-petals:hover {
+      background-color: rgba(201, 138, 135, 0.28);
+      transform: translateY(-2px);
+    }
+
+    .btn-petals:focus-visible {
+      outline: 2px solid var(--champagne-gold);
+      outline-offset: 3px;
+    }
+
+    /* ==========================================================================
+       10. SECTION 6 — FINAL WISHES FOOTER
+       ========================================================================== */
+    .final-section {
+      position: relative;
+      padding: 7rem 1.5rem 6rem;
+      background: linear-gradient(180deg, var(--bg-ivory) 0%, rgba(245, 230, 228, 0.45) 100%);
+      border-top: 1px solid rgba(197, 164, 109, 0.22);
+      text-align: center;
+    }
+
+    .final-blessing {
+      font-family: var(--font-serif);
+      font-size: clamp(1.55rem, 3vw, 2.15rem);
+      font-weight: 400;
+      line-height: 1.55;
+      color: var(--charcoal-ink);
+      max-width: 660px;
+      margin: 0 auto 2rem;
+    }
+
+    .closing-mantra {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(2.15rem, 4.8vw, 3.4rem);
+      color: var(--dusty-rose-deep);
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+    }
+
+    .friends-credit {
+      font-size: 0.76rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--warm-taupe);
+      margin-bottom: 2.75rem;
+    }
+
+    .back-top-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.74rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--warm-taupe);
+      text-decoration: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 9999px;
+      transition: color 0.3s ease, background-color 0.3s ease;
+    }
+
+    .back-top-link:hover {
+      color: var(--charcoal-ink);
+      background-color: rgba(245, 230, 228, 0.55);
+    }
+
+    /* ==========================================================================
+       11. SCROLL REVEAL & REDUCED MOTION ACCESSIBILITY
+       ========================================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .delay-1 { transition-delay: 0.12s; }
+    .delay-2 { transition-delay: 0.26s; }
+    .delay-3 { transition-delay: 0.4s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating Blush Rose Petals & Champagne Gold Sparkles Canvas -->
+  <canvas id="petal-canvas" aria-hidden="true"></canvas>
+
+  <!-- Minimalist Side Navigation Dots (Desktop & Tablet) -->
+  <nav class="chapter-nav" aria-label="Keepsake sections">
+    <a href="#welcome" class="chapter-link active" data-section="welcome" aria-label="Welcome">
+      <span class="chapter-label">Welcome</span>
+      <span class="chapter-dot"></span>
+    </a>
+    <a href="#new-chapter" class="chapter-link" data-section="new-chapter" aria-label="New Chapter">
+      <span class="chapter-label">New Chapter</span>
+      <span class="chapter-dot"></span>
+    </a>
+    <a href="#personal-letter" class="chapter-link" data-section="personal-letter" aria-label="Personal Letter">
+      <span class="chapter-label">Our Letter</span>
+      <span class="chapter-dot"></span>
+    </a>
+    <a href="#little-one" class="chapter-link" data-section="little-one" aria-label="Little One">
+      <span class="chapter-label">Little One</span>
+      <span class="chapter-dot"></span>
+    </a>
+    <a href="#interactive-surprise" class="chapter-link" data-section="interactive-surprise" aria-label="Special Blessing">
+      <span class="chapter-label">Blessing</span>
+      <span class="chapter-dot"></span>
+    </a>
+    <a href="#final-wishes" class="chapter-link" data-section="final-wishes" aria-label="Final Wishes">
+      <span class="chapter-label">Wishes</span>
+      <span class="chapter-dot"></span>
+    </a>
+  </nav>
+
+  <!-- ==========================================================================
+       SECTION 1 — WELCOME
+       ========================================================================== -->
+  <header id="welcome" class="hero-section paper-pattern">
+    <div class="ambient-glow glow-top-left" aria-hidden="true"></div>
+    <div class="ambient-glow glow-bottom-right" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <!-- Delicate Custom Botanical Floral Sprig SVG -->
+      <div class="hero-floral anim-1" aria-hidden="true">
+        <svg viewBox="0 0 180 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 68C55 32 125 32 158 68" stroke="#C5A46D" stroke-width="1.25" stroke-linecap="round"/>
+          <!-- Center Blossom -->
+          <circle cx="90" cy="36" r="4.5" fill="#F5E6E4" stroke="#C98A87" stroke-width="1.2"/>
+          <path d="M90 21C93.5 26.5 93.5 31 90 36C86.5 31 86.5 26.5 90 21Z" fill="#F5E6E4" stroke="#C98A87" stroke-width="1"/>
+          <path d="M76 32C81.5 32 85.5 34 90 36C85 37.5 80.5 36.5 76 32Z" fill="#F5E6E4" stroke="#C98A87" stroke-width="1"/>
+          <path d="M104 32C98.5 32 94.5 34 90 36C95 37.5 99.5 36.5 104 32Z" fill="#F5E6E4" stroke="#C98A87" stroke-width="1"/>
+          <!-- Left Botanical Leaves -->
+          <path d="M62 43C54 36 47 37 44 42C51 45 57 45 62 43Z" fill="#FDFBF7" stroke="#C5A46D" stroke-width="1.1"/>
+          <path d="M43 54C35 49 29 51 27 56C34 58 39 57 43 54Z" fill="#FDFBF7" stroke="#C5A46D" stroke-width="1.1"/>
+          <!-- Right Botanical Leaves -->
+          <path d="M118 43C126 36 133 37 136 42C129 45 123 45 118 43Z" fill="#FDFBF7" stroke="#C5A46D" stroke-width="1.1"/>
+          <path d="M137 54C145 49 151 51 153 56C146 58 141 57 137 54Z" fill="#FDFBF7" stroke="#C5A46D" stroke-width="1.1"/>
+          <!-- Champagne Accents -->
+          <circle cx="90" cy="13" r="1.6" fill="#C5A46D"/>
+          <circle cx="66" cy="24" r="1.3" fill="#C98A87"/>
+          <circle cx="114" cy="24" r="1.3" fill="#C98A87"/>
+        </svg>
+      </div>
+
+      <p class="eyebrow anim-1">From Yuvraj, Rithika, Lahari &amp; Shubham</p>
+
+      <h1 class="hero-title anim-2">
+        For Sharanya <span>&amp;</span> Nagaraju Bava
+      </h1>
+
+      <div class="ornament-divider anim-2" aria-hidden="true">
+        <span class="ornament-line"></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="#C98A87">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <span class="ornament-line"></span>
+      </div>
+
+      <p class="hero-subtitle anim-3">
+        “A little miracle is on the way...”
+      </p>
+
+      <div class="anim-4">
+        <button id="open-surprise-btn" type="button" class="btn-primary">
+          <span>Open your surprise</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M19 12l-7 7-7-7"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         SECTION 2 — THEIR NEW CHAPTER
+         ========================================================================== -->
+    <section id="new-chapter" class="chapter-section">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow eyebrow-gold">Chapter One</span>
+          <h2 class="section-title">
+            Two Hearts, Soon to Beat as <em>Three</em>
+          </h2>
+        </div>
+
+        <div class="chapter-grid">
+          <!-- Custom Botanical Crest with Three Intertwined Hearts -->
+          <div class="crest-card reveal delay-1">
+            <svg class="crest-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Botanical wreath encircling three intertwined hearts">
+              <circle cx="100" cy="100" r="78" stroke="#C5A46D" stroke-width="1" stroke-dasharray="3 4"/>
+              <circle cx="100" cy="100" r="70" stroke="#C98A87" stroke-width="0.85" opacity="0.6"/>
+              <!-- Cardinal Botanical Leaves -->
+              <path d="M100 22C94 29 94 36 100 41C106 36 106 29 100 22Z" fill="#FDFBF7" stroke="#C5A46D" stroke-width="1.15"/>
+              <path d="M100 178C94 171 94 164 100 159C106 164 106 171 100 178Z" fill="#FDFBF7" stroke="#C5A46D" stroke-width="1.15"/>
+              <path d="M22 100C29 94 36 94 41 100C36 106 29 106 22 100Z" fill="#FDFBF7" stroke="#C5A46D" stroke-width="1.15"/>
+              <path d="M178 100C171 94 164 94 159 100C164 106 171 106 178 100Z" fill="#FDFBF7" stroke="#C5A46D" stroke-width="1.15"/>
+              <!-- Overlapping Hearts of Sharanya & Nagaraju Bava -->
+              <path d="M84 114C84 114 60 98 60 82C60 73 67 67 75 67C80 67 84 70 84 70C84 70 88 67 93 67C101 67 108 73 108 82C108 98 84 114 84 114Z" stroke="#C98A87" stroke-width="1.5" fill="#F5E6E4" fill-opacity="0.6"/>
+              <path d="M116 114C116 114 92 98 92 82C92 73 99 67 107 67C112 67 116 70 116 70C116 70 120 67 125 67C133 67 140 73 140 82C140 98 116 114 116 114Z" stroke="#C5A46D" stroke-width="1.5" fill="#FDFBF7" fill-opacity="0.7"/>
+              <!-- Baby Heart Nestled Below -->
+              <path d="M100 135C100 135 88 126 88 118C88 113.5 91.5 110.5 95.5 110.5C98 110.5 100 112.2 100 112.2C100 112.2 102 110.5 104.5 110.5C108.5 110.5 112 113.5 112 118C112 126 100 135 100 135Z" fill="#C98A87"/>
+            </svg>
+            <p class="crest-names">Sharanya &amp; Nagaraju Bava</p>
+            <p class="crest-caption">A Love Story Expanding</p>
+          </div>
+
+          <!-- Narrative -->
+          <div class="chapter-narrative reveal delay-2">
+            <p class="lead-paragraph">
+              Every great love story has chapters that take your breath away—and watching you both step into parenthood is our favourite one yet.
+            </p>
+            <p class="body-paragraph">
+              Seeing the two of you build a life rooted in affection, patience, and genuine laughter has always been a joy for all of us. Now, all the warmth you share is about to become the very first home a tiny soul will ever know.
+            </p>
+            <p class="body-paragraph">
+              In the months ahead, your days will fill with soft lullabies, quiet midnight whispers, tiny fingers wrapped around yours, and a love so deep it turns every ordinary moment into a treasure.
+            </p>
+            <blockquote class="editorial-quote">
+              “Before this little one even arrives, they are already surrounded by the purest love—and four proud aunts and uncles who can’t wait to hold them.”
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3 — A PERSONAL LETTER
+         ========================================================================== -->
+    <section id="personal-letter" class="letter-section paper-pattern">
+      <div class="container-narrow">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">Written From Our Hearts</span>
+          <h2 class="section-title">A Personal Letter for You Both</h2>
+        </div>
+
+        <article class="stationery-card reveal delay-1">
+          <div class="stationery-header">
+            <div class="monogram-badge">
+              <div class="monogram-circle" aria-hidden="true">S&amp;N</div>
+              <div>
+                <p class="stationery-meta-label">Keepsake Letter</p>
+                <p class="stationery-meta-title">For Sharanya &amp; Nagaraju Bava</p>
+              </div>
+            </div>
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C5A46D" stroke-width="1.3" aria-hidden="true">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </div>
+
+          <p class="salutation">Dear Sharanya &amp; Nagaraju Bava,</p>
+
+          <div class="letter-body">
+            <p>
+              Hearing the wonderful news that you are expecting a baby filled all of our hearts with pure, unforgettable joy. There are few moments in life as tender and awe-inspiring as welcoming a child into the world, and we cannot think of two people more ready to nurture, guide, and cherish a little one than the two of you.
+            </p>
+            <p>
+              Sharanya, watching you step into motherhood is beyond special—your grace, kindness, and gentle spirit are going to make you the most extraordinary mom. And Nagaraju Bava, your warmth, strength, and steady care will always be the safe harbour your little family can lean on.
+            </p>
+            <p class="letter-highlight">
+              From all the laughter and memories the four of us have shared with you to this magical new milestone, we are endlessly grateful to celebrate this journey right by your side. May your home echo with tiny giggles, peaceful sleep, and boundless joy as you begin this beautiful adventure together.
+            </p>
+          </div>
+
+          <div class="signature-footer">
+            <p class="sign-off-label">With all our love, hugs &amp; excitement,</p>
+            <p class="signature-names">Yuvraj, Rithika, Lahari &amp; Shubham</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4 — A LITTLE ONE IS ON THE WAY
+         ========================================================================== -->
+    <section id="little-one" class="little-one-section">
+      <!-- Twinkling Background Stars -->
+      <svg class="deco-star" style="top: 4rem; left: 8%; width: 24px; height: 24px;" viewBox="0 0 24 24" fill="#C5A46D" aria-hidden="true">
+        <path d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1Z"/>
+      </svg>
+      <svg class="deco-star" style="bottom: 4.5rem; right: 9%; width: 20px; height: 20px; animation-delay: 1.5s;" viewBox="0 0 24 24" fill="#C98A87" aria-hidden="true">
+        <path d="M12 1L14.8 9.2L23 12L14.8 14.8L12 23L9.2 14.8L1 12L9.2 9.2L12 1Z"/>
+      </svg>
+
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow eyebrow-gold">Sweet Anticipation</span>
+          <h2 class="section-title">A Little One Is on the Way</h2>
+          <p class="body-paragraph" style="margin-top: 1rem;">
+            Whether wrapped in soft ivory, warm oatmeal, or gentle blush—a tiny miracle is preparing to fill your arms and brighten every corner of your world.
+          </p>
+        </div>
+
+        <!-- Delicate Line-Art Baby Shoes Medallion -->
+        <div class="baby-medallion reveal delay-1">
+          <svg class="baby-shoes-svg" viewBox="0 0 260 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Delicate line-art illustration of tiny baby shoes surrounded by crescent moon, stars, and botanical leaves">
+            <!-- Crescent Moon -->
+            <path d="M46 28C39 31 35 39 37 47C39 55 47 60 55 59C48 56 44 49 45 41C46 35 49 31 53 28C51 27 48 27 46 28Z" stroke="#C5A46D" stroke-width="1.3" fill="#FDFBF7"/>
+            <!-- Stars -->
+            <path d="M210 34L212 40L218 42L212 44L210 50L208 44L202 42L208 40L210 34Z" fill="#C5A46D"/>
+            <path d="M130 18L131.5 22.5L136 24L131.5 25.5L130 30L128.5 25.5L124 24L128.5 22.5L130 18Z" fill="#C98A87"/>
+            <circle cx="84" cy="34" r="1.6" fill="#C5A46D"/>
+            <circle cx="178" cy="28" r="1.6" fill="#C98A87"/>
+
+            <!-- Left Tiny Baby Shoe -->
+            <g transform="translate(52, 62)">
+              <path d="M10 64C10 69 24 72 44 72C64 72 76 68 76 62" stroke="#3A302C" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M12 63C9 55 11 42 18 34C22 29 24 22 26 18C32 20 40 20 46 18C48 26 52 34 62 39C72 44 77 52 75 61C63 65 25 66 12 63Z" fill="#F5E6E4" fill-opacity="0.7" stroke="#3A302C" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M48 33C43 28 38 30 41 35C43 37 47 35 48 33Z" stroke="#C5A46D" stroke-width="1.3" fill="#FDFBF7"/>
+              <path d="M48 33C53 28 58 30 55 35C53 37 49 35 48 33Z" stroke="#C5A46D" stroke-width="1.3" fill="#FDFBF7"/>
+              <circle cx="48" cy="33" r="1.8" fill="#C5A46D"/>
+            </g>
+
+            <!-- Right Tiny Baby Shoe -->
+            <g transform="translate(132, 68) rotate(5)">
+              <path d="M10 64C10 69 24 72 44 72C64 72 76 68 76 62" stroke="#3A302C" stroke-width="1.4" stroke-linecap="round"/>
+              <path d="M12 63C9 55 11 42 18 34C22 29 24 22 26 18C32 20 40 20 46 18C48 26 52 34 62 39C72 44 77 52 75 61C63 65 25 66 12 63Z" fill="#FDFBF7" stroke="#3A302C" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M48 33C43 28 38 30 41 35C43 37 47 35 48 33Z" stroke="#C98A87" stroke-width="1.3" fill="#F5E6E4"/>
+              <path d="M48 33C53 28 58 30 55 35C53 37 49 35 48 33Z" stroke="#C98A87" stroke-width="1.3" fill="#F5E6E4"/>
+              <circle cx="48" cy="33" r="1.8" fill="#C98A87"/>
+            </g>
+
+            <!-- Botanical Olive Sprig -->
+            <path d="M68 156C105 164 155 164 192 156" stroke="#C5A46D" stroke-width="1.15" stroke-linecap="round"/>
+            <path d="M102 160C97 154 92 154 89 158C94 161 98 161 102 160Z" fill="#F5E6E4" stroke="#C5A46D" stroke-width="1"/>
+            <path d="M130 162C127 155 122 154 119 158C123 162 127 162 130 162Z" fill="#F5E6E4" stroke="#C5A46D" stroke-width="1"/>
+            <path d="M158 160C163 154 168 154 171 158C166 161 162 161 158 160Z" fill="#F5E6E4" stroke="#C5A46D" stroke-width="1"/>
+          </svg>
+          <p class="medallion-caption">Ten tiny toes &amp; a lifetime of wonder</p>
+        </div>
+
+        <!-- Three Keepsake Milestone Cards -->
+        <div class="wishes-grid">
+          <div class="wish-card reveal delay-1">
+            <div class="wish-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+              </svg>
+            </div>
+            <h3 class="wish-card-title">Gentle Lullabies</h3>
+            <p class="wish-card-text">
+              Peaceful late-night cuddles, rhythmic heartbeats, and the quiet comfort of knowing they are safe in your arms.
+            </p>
+          </div>
+
+          <div class="wish-card reveal delay-2">
+            <div class="wish-icon" style="color: var(--champagne-gold);" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <h3 class="wish-card-title">First Milestones</h3>
+            <p class="wish-card-text">
+              The very first smile, tiny footsteps across the floor, and discovering the beauty of the world through curious eyes.
+            </p>
+          </div>
+
+          <div class="wish-card reveal delay-3">
+            <div class="wish-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+              </svg>
+            </div>
+            <h3 class="wish-card-title">Endless Wonder</h3>
+            <p class="wish-card-text">
+              A home overflowing with spontaneous laughter, bedtime stories, and golden memories you will hold onto forever.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5 — INTERACTIVE SURPRISE
+         ========================================================================== -->
+    <section id="interactive-surprise" class="surprise-section paper-pattern">
+      <div class="container-narrow">
+        <div class="reveal" style="margin-bottom: 2.5rem;">
+          <span class="eyebrow">A Little Keepsake For You</span>
+          <h2 class="section-title">Unseal a Special Blessing</h2>
+          <p class="body-paragraph" style="margin-top: 0.85rem;">
+            Tap the golden seal below to open a hidden promise tucked away for Sharanya &amp; Nagaraju Bava.
+          </p>
+        </div>
+
+        <div id="envelope-box" class="envelope-box reveal delay-1">
+          <span class="corner-flourish corner-tl" aria-hidden="true"></span>
+          <span class="corner-flourish corner-tr" aria-hidden="true"></span>
+          <span class="corner-flourish corner-bl" aria-hidden="true"></span>
+          <span class="corner-flourish corner-br" aria-hidden="true"></span>
+
+          <!-- Sealed Trigger -->
+          <div id="seal-prompt">
+            <div class="wax-seal" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+            </div>
+
+            <button id="reveal-blessing-btn"
+                    type="button"
+                    class="btn-reveal"
+                    aria-expanded="false"
+                    aria-controls="hidden-surprise-panel">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3v18M3 12h18"/>
+              </svg>
+              <span>Tap to Reveal Our Special Blessing</span>
+            </button>
+          </div>
+
+          <!-- Hidden Message Revealed Smoothly on Click -->
+          <div id="hidden-surprise-panel" class="hidden-surprise" aria-hidden="true">
+            <p class="surprise-badge">
+              From Yuvraj, Rithika, Lahari &amp; Shubham — your forever cheerleaders, unofficial babysitters &amp; proudest aunts &amp; uncles-in-waiting
+            </p>
+            <h3 class="surprise-heading">
+              “You are going to be extraordinary parents.”
+            </h3>
+            <p class="surprise-text">
+              On the days when you feel tired, remember how deeply you are cherished. And on the days when your hearts feel too full for words, know that Yuvraj, Rithika, Lahari, and Shubham are cheering you on—and always just a call away whenever you need a helping hand or a break! Your baby is already the luckiest little soul in the world to call you Mom and Dad.
+            </p>
+            <button id="shower-petals-btn" type="button" class="btn-petals">
+              <span aria-hidden="true">&#10047;</span>
+              <span>Shower With Rose Petals</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 6 — FINAL WISHES
+         ========================================================================== -->
+    <footer id="final-wishes" class="final-section">
+      <div class="container-narrow reveal">
+        <!-- Botanical Divider SVG -->
+        <svg width="110" height="38" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin: 0 auto 2rem; display: block;" aria-hidden="true">
+          <path d="M10 20H48M72 20H110" stroke="#C5A46D" stroke-width="1.1" stroke-linecap="round"/>
+          <path d="M60 10C62.5 15 62.5 25 60 30C57.5 25 57.5 15 60 10Z" fill="#F5E6E4" stroke="#C98A87" stroke-width="1.15"/>
+          <path d="M50 20C55 17.5 65 17.5 70 20C65 22.5 55 22.5 50 20Z" fill="#F5E6E4" stroke="#C98A87" stroke-width="1.15"/>
+        </svg>
+
+        <span class="eyebrow" style="color: var(--warm-taupe);">Our Forever Wish For You</span>
+
+        <p class="final-blessing">
+          Wishing you radiant health, boundless happiness, gentle mornings, and a lifetime of golden memories as your beautiful family grows.
+        </p>
+
+        <p class="closing-mantra">
+          “Already loved. Forever cherished.”
+        </p>
+
+        <p class="friends-credit">
+          Gifted with love by Yuvraj, Rithika, Lahari &amp; Shubham
+        </p>
+
+        <a href="#welcome" class="back-top-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+          <span>Read Again From the Beginning</span>
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==========================================================================
+       VANILLA JAVASCRIPT — SMOOTH SCROLL, REVEALS & FLOATING PETAL CELEBRATION
+       ========================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ------------------------------------------------------------------------
+         1. HERO CTA SMOOTH SCROLL
+         ------------------------------------------------------------------------ */
+      const openSurpriseBtn = document.getElementById('open-surprise-btn');
+      const newChapterSection = document.getElementById('new-chapter');
+
+      if (openSurpriseBtn && newChapterSection) {
+        openSurpriseBtn.addEventListener('click', () => {
+          newChapterSection.scrollIntoView({ behavior: 'smooth' });
+          burstPetals(18);
+        });
+      }
+
+      /* ------------------------------------------------------------------------
+         2. SCROLL REVEAL & CHAPTER DOT TRACKING
+         ------------------------------------------------------------------------ */
+      const revealEls = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.14, rootMargin: '0px 0px -36px 0px' }
+      );
+
+      revealEls.forEach((el) => revealObserver.observe(el));
+
+      const sections = document.querySelectorAll('header[id], section[id], footer[id]');
+      const chapterLinks = document.querySelectorAll('.chapter-link');
+
+      const sectionObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const activeId = entry.target.getAttribute('id');
+              chapterLinks.forEach((link) => {
+                link.classList.toggle('active', link.dataset.section === activeId);
+              });
+            }
+          });
+        },
+        { threshold: 0.45 }
+      );
+
+      sections.forEach((sec) => sectionObserver.observe(sec));
+
+      /* ------------------------------------------------------------------------
+         3. INTERACTIVE HIDDEN SURPRISE REVEAL
+         ------------------------------------------------------------------------ */
+      const envelopeBox = document.getElementById('envelope-box');
+      const sealPrompt = document.getElementById('seal-prompt');
+      const revealBlessingBtn = document.getElementById('reveal-blessing-btn');
+      const hiddenSurprisePanel = document.getElementById('hidden-surprise-panel');
+      const showerPetalsBtn = document.getElementById('shower-petals-btn');
+
+      if (revealBlessingBtn && envelopeBox) {
+        revealBlessingBtn.addEventListener('click', () => {
+          envelopeBox.classList.add('is-open');
+          revealBlessingBtn.setAttribute('aria-expanded', 'true');
+          hiddenSurprisePanel.setAttribute('aria-hidden', 'false');
+          sealPrompt.style.display = 'none';
+          burstPetals(42);
+        });
+      }
+
+      if (showerPetalsBtn) {
+        showerPetalsBtn.addEventListener('click', () => {
+          burstPetals(45);
+        });
+      }
+
+      /* ------------------------------------------------------------------------
+         4. AMBIENT FLOATING ROSE PETALS & CHAMPAGNE SPARKLES
+         ------------------------------------------------------------------------ */
+      const canvas = document.getElementById('petal-canvas');
+      const ctx = canvas ? canvas.getContext('2d') : null;
+      let particles = [];
+
+      function resizeCanvas() {
+        if (!canvas) return;
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      class Petal {
+        constructor(isBurst = false) {
+          this.reset(isBurst);
+        }
+
+        reset(isBurst = false) {
+          this.x = Math.random() * canvas.width;
+          this.y = isBurst
+            ? Math.random() * canvas.height * 0.4 - 30
+            : -20 - Math.random() * canvas.height;
+          this.size = 5 + Math.random() * 6.5;
+          this.speedY = isBurst ? 1.15 + Math.random() * 1.75 : 0.42 + Math.random() * 0.68;
+          this.speedX = (Math.random() - 0.5) * 0.75;
+          this.rotation = Math.random() * Math.PI * 2;
+          this.rotationSpeed = (Math.random() - 0.5) * 0.024;
+          this.sway = Math.random() * Math.PI * 2;
+          this.opacity = 0.35 + Math.random() * 0.45;
+          const colors = ['#F5E6E4', '#E8C5C1', '#C98A87', '#D9BC84'];
+          this.color = colors[Math.floor(Math.random() * colors.length)];
+          this.isSparkle = Math.random() > 0.72;
+          this.isBurst = isBurst;
+        }
+
+        update() {
+          this.sway += 0.02;
+          this.x += this.speedX + Math.sin(this.sway) * 0.42;
+          this.y += this.speedY;
+          this.rotation += this.rotationSpeed;
+
+          if (this.y > canvas.height + 24) {
+            if (this.isBurst) {
+              this.opacity = 0;
+            } else {
+              this.reset(false);
+            }
+          }
+        }
+
+        draw() {
+          if (!ctx || this.opacity <= 0) return;
+          ctx.save();
+          ctx.translate(this.x, this.y);
+          ctx.rotate(this.rotation);
+          ctx.globalAlpha = this.opacity;
+          ctx.fillStyle = this.color;
+
+          if (this.isSparkle) {
+            ctx.beginPath();
+            ctx.arc(0, 0, this.size * 0.32, 0, Math.PI * 2);
+            ctx.fill();
+          } else {
+            ctx.beginPath();
+            ctx.moveTo(0, -this.size * 0.6);
+            ctx.bezierCurveTo(
+              this.size * 0.7, -this.size * 0.6,
+              this.size * 0.7, this.size * 0.6,
+              0, this.size * 0.8
+            );
+            ctx.bezierCurveTo(
+              -this.size * 0.7, this.size * 0.6,
+              -this.size * 0.7, -this.size * 0.6,
+              0, -this.size * 0.6
+            );
+            ctx.fill();
+          }
+
+          ctx.restore();
+        }
+      }
+
+      function burstPetals(count = 24) {
+        if (prefersReducedMotion || !canvas) return;
+        for (let i = 0; i < count; i++) {
+          particles.push(new Petal(true));
+        }
+        if (particles.length > 90) {
+          particles = particles.slice(particles.length - 90);
+        }
+      }
+
+      function animate() {
+        if (!ctx || !canvas) return;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        particles.forEach((p) => {
+          p.update();
+          p.draw();
+        });
+
+        particles = particles.filter((p) => !p.isBurst || p.opacity > 0);
+        requestAnimationFrame(animate);
+      }
+
+      if (!prefersReducedMotion && canvas) {
+        const ambientCount = window.innerWidth < 640 ? 12 : 20;
+        for (let i = 0; i < ambientCount; i++) {
+          particles.push(new Petal(false));
+        }
+        animate();
+      }
+    });
+  </script>
+</body>
+</html>
